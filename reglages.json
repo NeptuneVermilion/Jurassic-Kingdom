@@ -1,10 +1,11 @@
 {
   "nom": "Jurassic Kingdom",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "auteur": "thomboy1911",
   "nouveautes": [
-    "Trois parcs : terrestre, aquatique et polaire",
-    "150 combats en 3D dans la campagne",
-    "Ports à améliorer et bateaux de nourriture"
+    "6 nouvelles créatures, dont le Ptéranodon",
+    "Parc et arène aquatiques sous la mer",
+    "Quêtes avec le Dr Gideon, Shiu et Yung",
+    "23 attaques spéciales animées"
   ]
 }
